@@ -1,0 +1,267 @@
+
+/* ================= EMPLOYEE MY TASKS ================= */
+
+.my-tasks-page {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.my-tasks-page * {
+    box-sizing: border-box;
+}
+
+/* ================= SEARCH AND FILTER ================= */
+
+.my-tasks-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    margin-bottom: 22px;
+}
+
+.my-tasks-toolbar input,
+.my-tasks-toolbar select,
+.my-tasks-table select {
+    min-height: 43px;
+    padding: 10px 13px;
+    border: 1px solid #e8e6f0;
+    border-radius: 9px;
+    outline: none;
+    background: #ffffff;
+    color: #514e68;
+    font-size: 13px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.my-tasks-toolbar input {
+    flex: 1;
+    min-width: 0;
+}
+
+.my-tasks-toolbar input::placeholder {
+    color: #aaa8b7;
+}
+
+.my-tasks-toolbar input:focus,
+.my-tasks-toolbar select:focus,
+.my-tasks-table select:focus {
+    border-color: #a99bed;
+    box-shadow: 0 0 0 3px rgba(105, 86, 216, 0.08);
+}
+
+/* ================= TASK TABLE ================= */
+
+.my-tasks-table-wrapper {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.my-tasks-table {
+    width: 100%;
+    min-width: 950px;
+}
+
+.my-tasks-table th {
+    white-space: nowrap;
+}
+
+.my-tasks-table td {
+    vertical-align: middle;
+}
+
+.my-tasks-table td strong,
+.my-tasks-table td small {
+    display: block;
+}
+
+.my-tasks-table td strong {
+    color: #403d5b;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.my-tasks-table td small {
+    margin-top: 5px;
+    max-width: 210px;
+    color: #9290a2;
+    font-size: 11px;
+    line-height: 1.5;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* ================= STATUS DROPDOWN ================= */
+
+.my-tasks-table select {
+    width: 145px;
+    max-width: 100%;
+    min-height: 37px;
+    padding: 8px 10px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.my-tasks-table select:disabled {
+    background: #f3f2f7;
+    color: #9997a8;
+    border-color: #eae9ef;
+    cursor: not-allowed;
+    opacity: 0.85;
+}
+
+/* ================= EMPTY STATE ================= */
+
+.my-tasks-empty {
+    padding: 40px !important;
+    text-align: center;
+    color: #9290a2 !important;
+    font-size: 13px;
+}
+
+/* ================= TABLET ================= */
+
+@media (max-width: 900px) {
+    .my-tasks-table {
+        min-width: 850px;
+    }
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 650px) {
+    .my-tasks-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 11px;
+        margin-bottom: 18px;
+    }
+
+    .my-tasks-toolbar input,
+    .my-tasks-toolbar select {
+        width: 100%;
+        min-height: 44px;
+    }
+
+    /* Convert table into task cards */
+
+    .my-tasks-table-wrapper {
+        overflow: visible;
+        border: none;
+    }
+
+    .my-tasks-table {
+        display: block;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .my-tasks-table thead {
+        display: none;
+    }
+
+    .my-tasks-table tbody {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 13px;
+    }
+
+    .my-tasks-table tbody tr {
+        display: block;
+        width: 100%;
+        margin: 0;
+        padding: 10px 15px;
+        background: #ffffff;
+        border: 1px solid #eeedf5;
+        border-radius: 13px;
+        box-shadow: 0 3px 10px rgba(48, 45, 80, 0.045);
+    }
+
+    .my-tasks-table tbody td {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 12px;
+        width: 100%;
+        min-width: 0;
+        padding: 12px 0;
+        border-bottom: 1px solid #f0eff5;
+        text-align: right;
+        overflow-wrap: anywhere;
+        font-size: 12px;
+    }
+
+    .my-tasks-table tbody td:last-child {
+        border-bottom: none;
+    }
+
+    .my-tasks-table tbody td::before {
+        content: attr(data-label);
+        flex: 0 0 100px;
+        color: #77758a;
+        font-size: 11px;
+        font-weight: 650;
+        text-align: left;
+    }
+
+    .my-tasks-table td strong,
+    .my-tasks-table td small {
+        text-align: right;
+    }
+
+    .my-tasks-table td small {
+        max-width: 180px;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+    .my-tasks-table td select {
+        width: 145px;
+        min-height: 38px;
+    }
+
+    .my-tasks-table tbody td.my-tasks-empty {
+        display: block;
+        padding: 27px 12px !important;
+        text-align: center;
+        border: none;
+    }
+
+    .my-tasks-table tbody td.my-tasks-empty::before {
+        display: none;
+    }
+}
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 380px) {
+    .my-tasks-table tbody tr {
+        padding: 8px 11px;
+    }
+
+    .my-tasks-table tbody td::before {
+        flex-basis: 82px;
+        font-size: 10px;
+    }
+
+    .my-tasks-table td select {
+        width: 130px;
+        font-size: 11px;
+    }
+}
+
+/* ================= ACCESSIBILITY ================= */
+
+@media (prefers-reduced-motion: reduce) {
+    .my-tasks-toolbar input,
+    .my-tasks-toolbar select,
+    .my-tasks-table select {
+        transition: none;
+    }
+}

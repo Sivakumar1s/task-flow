@@ -1,0 +1,294 @@
+
+/* Main Page */
+.reports-page {
+  width: 100%;
+  padding: 24px;
+  animation: reportsFadeIn 0.3s ease;
+}
+
+@keyframes reportsFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Header */
+.reports-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.reports-header h2 {
+  margin: 0 0 6px;
+  color: #25213a;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.reports-header p {
+  margin: 0;
+  color: #858197;
+  font-size: 14px;
+}
+
+/* Total Reports Count */
+.reports-count {
+  padding: 11px 17px;
+  border: 1px solid #e9e3ff;
+  border-radius: 9px;
+  background: #f5f2ff;
+  color: #6650bd;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.reports-count strong {
+  margin-left: 5px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* Search */
+.reports-search {
+  position: relative;
+  flex: 1;
+  max-width: 420px;
+}
+
+.reports-search input {
+  width: 100%;
+  padding: 11px 14px 11px 38px;
+  border: 1px solid #e5e1ef;
+  border-radius: 8px;
+  background: #fff;
+  color: #38334b;
+  font-size: 13px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.reports-search::before {
+  content: "⌕";
+  position: absolute;
+  left: 13px;
+  top: 50%;
+  transform: translateY(-52%);
+  color: #938ba8;
+  font-size: 21px;
+  pointer-events: none;
+}
+
+.reports-search input:focus {
+  border-color: #7863df;
+  box-shadow: 0 0 0 3px rgba(120, 99, 223, 0.1);
+}
+
+.reports-search input::placeholder {
+  color: #aaa5b7;
+}
+
+/* Progress Filter */
+.reports-filter {
+  min-width: 170px;
+  padding: 11px 13px;
+  border: 1px solid #e5e1ef;
+  border-radius: 8px;
+  background: #fff;
+  color: #514b65;
+  font-size: 13px;
+  outline: none;
+  cursor: pointer;
+}
+
+.reports-filter:focus {
+  border-color: #7863df;
+  box-shadow: 0 0 0 3px rgba(120, 99, 223, 0.1);
+}
+
+/* Employee and Task Details */
+.reports-table td strong {
+  display: block;
+  color: #302b45;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.reports-table td small {
+  display: block;
+  margin-top: 5px;
+  color: #9994a8;
+  font-size: 11px;
+}
+
+/* Progress */
+.report-progress {
+  width: 125px;
+}
+
+.report-progress-info {
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 7px;
+}
+
+.report-progress-info strong {
+  color: #6650bd;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.report-progress-track {
+  width: 100%;
+  height: 7px;
+  border-radius: 20px;
+  background: #eeeaf7;
+  overflow: hidden;
+}
+
+.report-progress-fill {
+  height: 100%;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #9a82f4, #644bd1);
+  transition: width 0.4s ease;
+}
+
+/* Description */
+.report-description {
+  max-width: 260px;
+  min-width: 150px;
+  color: #777187;
+  font-size: 12px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .reports-page {
+    padding: 20px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .reports-page {
+    padding: 15px;
+  }
+
+  .reports-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .reports-header h2 {
+    font-size: 21px;
+  }
+
+  .reports-count {
+    width: 100%;
+    text-align: center;
+  }
+
+  .reports-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+    padding: 17px;
+  }
+
+  .reports-search {
+    max-width: none;
+  }
+
+  .reports-filter {
+    width: 100%;
+  }
+}
+
+
+/* Improved Reports Table Layout */
+.reports-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.reports-table {
+  width: 100%;
+  min-width: 1100px;
+  table-layout: fixed;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.reports-table th,
+.reports-table td {
+  padding: 20px 22px;
+  vertical-align: middle;
+}
+
+/* Balanced column widths */
+.reports-table th:nth-child(1),
+.reports-table td:nth-child(1) {
+  width: 9%;
+}
+
+.reports-table th:nth-child(2),
+.reports-table td:nth-child(2) {
+  width: 16%;
+}
+
+.reports-table th:nth-child(3),
+.reports-table td:nth-child(3) {
+  width: 18%;
+}
+
+.reports-table th:nth-child(4),
+.reports-table td:nth-child(4) {
+  width: 17%;
+}
+
+.reports-table th:nth-child(5),
+.reports-table td:nth-child(5) {
+  width: 25%;
+}
+
+.reports-table th:nth-child(6),
+.reports-table td:nth-child(6) {
+  width: 15%;
+}
+
+/* Employee and task details */
+.reports-table td strong {
+  display: block;
+  line-height: 1.5;
+}
+
+.reports-table td small {
+  display: block;
+  margin-top: 8px;
+}
+
+/* Progress bar */
+.report-progress {
+  min-width: 150px;
+}
+
+.report-progress-track {
+  width: 100%;
+}
+
+/* Better row spacing */
+.reports-table tbody tr {
+  transition: background 0.2s ease;
+}
+
+.reports-table tbody tr:hover {
+  background: #f8f7ff;
+}

@@ -1,0 +1,26 @@
+# Eclipse workspace
+.metadata/
+
+# Spring Boot backend
+Task_Management/target/
+Task_Management/src/main/resources/application.properties
+*.class
+*.log
+
+# React frontend
+task_management_frontend/node_modules/
+task_management_frontend/dist/
+task_management_frontend/build/
+task_management_frontend/.env
+task_management_frontend/.env.*
+
+# IDE files
+.settings/
+.project
+.classpath
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

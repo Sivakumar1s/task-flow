@@ -1,0 +1,264 @@
+
+/* EMPLOYEE HOME */
+
+.employee-home {
+  width: 100%;
+  color: #272641;
+  animation: employeeFadeIn 0.35s ease;
+}
+
+/* PAGE ANIMATION */
+
+@keyframes employeeFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* WELCOME SECTION */
+
+.employee-welcome {
+  margin-bottom: 25px;
+}
+
+.employee-welcome h2 {
+  margin: 0 0 7px;
+  color: #302d50;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.employee-welcome p {
+  margin: 0;
+  color: #858399;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* STATISTICS GRID */
+
+.employee-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.employee-stat-card {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 23px 18px;
+  background: #ffffff;
+  border: 1px solid #eeedf5;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(43, 35, 95, 0.045);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.employee-stat-card::after {
+  content: "";
+  position: absolute;
+  width: 75px;
+  height: 75px;
+  right: -30px;
+  top: -30px;
+  border-radius: 50%;
+  background: rgba(105, 85, 215, 0.035);
+  pointer-events: none;
+}
+
+.employee-stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(43, 35, 95, 0.09);
+}
+
+/* STATISTICS ICON */
+
+.employee-stat-icon {
+  width: 53px;
+  height: 53px;
+  min-width: 53px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+}
+
+.employee-stat-icon svg {
+  width: 23px;
+  height: 23px;
+  flex-shrink: 0;
+}
+
+/* ICON COLORS */
+
+.total-card .employee-stat-icon {
+  background: #efebff;
+  color: #6955d7;
+}
+
+.pending-card .employee-stat-icon {
+  background: #fff1e2;
+  color: #e79535;
+}
+
+.progress-card .employee-stat-icon {
+  background: #e8f2ff;
+  color: #3985d8;
+}
+
+.completed-card .employee-stat-icon {
+  background: #e7f8ee;
+  color: #35a66b;
+}
+
+/* STATISTICS DETAILS */
+
+.employee-stat-details {
+  min-width: 0;
+}
+
+.employee-stat-card p {
+  margin: 0 0 9px;
+  color: #858399;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.employee-stat-card h2 {
+  margin: 0 0 7px;
+  color: #302d50;
+  font-size: 27px;
+  font-weight: 750;
+  letter-spacing: -0.5px;
+}
+
+.employee-stat-card span {
+  color: #9997a8;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* DASHBOARD ERROR */
+
+.employee-dashboard-error {
+  padding: 14px 17px;
+  margin-bottom: 22px;
+  background: #fff1f1;
+  color: #c94450;
+  border: 1px solid #ffd9dc;
+  border-left: 4px solid #df5965;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.employee-dashboard-error p {
+  margin: 0 0 12px;
+}
+
+.employee-dashboard-error button {
+  padding: 9px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #6955d7;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.employee-dashboard-error button:hover {
+  background: #5141a8;
+}
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+  .employee-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 520px) {
+  .employee-welcome {
+    margin-bottom: 20px;
+  }
+
+  .employee-welcome h2 {
+    font-size: 21px;
+  }
+
+  .employee-welcome p {
+    font-size: 12px;
+  }
+
+  .employee-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .employee-stat-card {
+    padding: 15px 12px;
+    gap: 10px;
+  }
+
+  .employee-stat-icon {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    border-radius: 11px;
+  }
+
+  .employee-stat-icon svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .employee-stat-card p {
+    font-size: 11px;
+    margin-bottom: 6px;
+  }
+
+  .employee-stat-card h2 {
+    font-size: 22px;
+  }
+
+  .employee-stat-card span {
+    font-size: 10px;
+  }
+}
+
+/* VERY SMALL MOBILE */
+
+@media (max-width: 360px) {
+  .employee-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .employee-stat-card {
+    padding: 16px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .employee-home,
+  .employee-stat-card {
+    animation: none;
+    transition: none;
+  }
+}

@@ -1,0 +1,369 @@
+
+/* MAIN PAGE */
+
+.projects-page {
+  width: 100%;
+  padding: 24px;
+  animation: projectsFadeIn 0.3s ease;
+}
+
+@keyframes projectsFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* PAGE HEADER */
+
+.projects-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.projects-header h2 {
+  margin: 0 0 6px;
+  color: #25213a;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.projects-header p {
+  margin: 0;
+  color: #858197;
+  font-size: 14px;
+}
+
+/* ADD PROJECT BUTTON */
+
+.add-project-btn {
+  border: none;
+  border-radius: 9px;
+  padding: 12px 20px;
+  background: linear-gradient(135deg, #7660e8, #5942c8);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(105, 81, 210, 0.2);
+  transition: 0.2s ease;
+}
+
+.add-project-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 16px rgba(105, 81, 210, 0.3);
+}
+
+/* TABLE HEADER */
+
+.projects-table-header h3 {
+  margin: 0 0 5px;
+  color: #302b45;
+  font-size: 17px;
+  font-weight: 650;
+}
+
+.projects-table-header p {
+  margin: 0;
+  color: #9994a8;
+  font-size: 13px;
+}
+
+/* STATUS FILTER */
+
+.project-status-filter {
+  min-width: 155px;
+  padding: 10px 13px;
+  border: 1px solid #e5e1ef;
+  border-radius: 8px;
+  background: #fff;
+  color: #514b65;
+  font-size: 13px;
+  outline: none;
+  cursor: pointer;
+}
+
+.project-status-filter:focus {
+  border-color: #7863df;
+  box-shadow: 0 0 0 3px rgba(120, 99, 223, 0.1);
+}
+
+/* PROJECT NAME */
+
+.project-name {
+  color: #302b45 !important;
+  font-weight: 600;
+}
+
+/* PROJECT STATUS BADGES */
+
+.project-status {
+  display: inline-block;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 650;
+  text-transform: capitalize;
+}
+
+.project-status.planned {
+  color: #6650bd;
+  background: #f0ecff;
+}
+
+.project-status.in_progress {
+  color: #1768c4;
+  background: #e8f2ff;
+}
+
+.project-status.completed {
+  color: #18865a;
+  background: #e6f8ef;
+}
+
+.project-status.on_hold {
+  color: #a36a12;
+  background: #fff5df;
+}
+
+.project-status.cancelled {
+  color: #c14454;
+  background: #ffeaed;
+}
+
+/* MODAL OVERLAY */
+
+.project-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: rgba(29, 24, 48, 0.55);
+  backdrop-filter: blur(4px);
+  overflow-y: auto;
+}
+
+/* MODAL */
+
+.project-modal {
+  width: 100%;
+  max-width: 510px;
+  max-height: 90vh;
+  padding: 25px;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 15px 50px rgba(20, 15, 50, 0.2);
+  overflow-y: auto;
+  animation: projectModalIn 0.25s ease;
+}
+
+@keyframes projectModalIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* MODAL HEADER */
+
+.project-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.project-modal-header h3 {
+  margin: 0;
+  color: #302b45;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.project-close-btn {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 8px;
+  background: #f3f1f8;
+  color: #777187;
+  font-size: 23px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.project-close-btn:hover {
+  background: #ebe6fb;
+  color: #5d47c5;
+}
+
+/* FORM FIELDS */
+
+.project-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 17px;
+}
+
+.project-form-group label {
+  color: #514b65;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.project-form-group input,
+.project-form-group textarea,
+.project-form-group select {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 11px 13px;
+  border: 1px solid #e5e1ef;
+  border-radius: 8px;
+  background: #fff;
+  color: #38334b;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.project-form-group textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+.project-form-group input:focus,
+.project-form-group textarea:focus,
+.project-form-group select:focus {
+  border-color: #7863df;
+  box-shadow: 0 0 0 3px rgba(120, 99, 223, 0.1);
+}
+
+.project-form-group input::placeholder,
+.project-form-group textarea::placeholder {
+  color: #aaa5b7;
+}
+
+/* MODAL FOOTER BUTTONS */
+
+.project-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid #f0edf6;
+}
+
+.project-cancel-btn,
+.project-save-btn {
+  padding: 11px 17px;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.project-cancel-btn {
+  color: #686276;
+  background: #f1eff5;
+}
+
+.project-cancel-btn:hover {
+  background: #e8e5ef;
+}
+
+.project-save-btn {
+  color: #fff;
+  background: linear-gradient(135deg, #7660e8, #5942c8);
+}
+
+.project-save-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(105, 81, 210, 0.25);
+}
+
+.project-save-btn:disabled,
+.project-cancel-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .projects-page {
+    padding: 20px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .projects-page {
+    padding: 15px;
+  }
+
+  .projects-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .projects-header h2 {
+    font-size: 21px;
+  }
+
+  .add-project-btn {
+    width: 100%;
+  }
+
+  .projects-table-header {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 17px;
+  }
+
+  .project-status-filter {
+    width: 100%;
+  }
+
+  .project-modal-overlay {
+    align-items: flex-start;
+    padding: 15px;
+  }
+
+  .project-modal {
+    margin: auto 0;
+    padding: 20px;
+  }
+
+  .project-modal-header h3 {
+    font-size: 18px;
+  }
+
+  .project-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .project-cancel-btn,
+  .project-save-btn {
+    width: 100%;
+  }
+}

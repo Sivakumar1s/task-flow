@@ -1,0 +1,285 @@
+
+/* Users Page */
+.users-page {
+  width: 100%;
+  animation: usersFadeIn 0.4s ease;
+}
+
+@keyframes usersFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Page Header */
+.users-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.users-header h2 {
+  color: #292444;
+  font-size: 25px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.users-header p {
+  color: #77738a;
+  font-size: 14px;
+  margin: 6px 0 0;
+}
+
+.add-user-btn {
+  background: linear-gradient(135deg, #7654e8, #5936c9);
+  color: #fff;
+  border: none;
+  border-radius: 9px;
+  padding: 11px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+  white-space: nowrap;
+}
+
+.add-user-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 14px rgba(103, 69, 210, 0.25);
+}
+
+/* Role Filter */
+.role-filter {
+  min-width: 150px;
+  padding: 9px 12px;
+  border: 1px solid #e2deef;
+  border-radius: 8px;
+  background: #fff;
+  color: #39334e;
+  font-size: 13px;
+  outline: none;
+  cursor: pointer;
+}
+
+.role-filter:focus {
+  border-color: #7654e8;
+  box-shadow: 0 0 0 3px rgba(118, 84, 232, 0.1);
+}
+
+/* User Details */
+.user-name {
+  color: #30294a;
+  font-weight: 600;
+}
+
+/* Role Badges */
+.user-role {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.user-role.admin {
+  background: #eee9ff;
+  color: #6744c8;
+}
+
+.user-role.manager {
+  background: #e5f2ff;
+  color: #2871b8;
+}
+
+.user-role.employee {
+  background: #e4f7ed;
+  color: #218653;
+}
+
+.no-actions {
+  color: #aaa5b5;
+  font-size: 13px;
+}
+
+/* Modal */
+.user-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(25, 20, 45, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  backdrop-filter: blur(4px);
+}
+
+.user-modal {
+  width: 100%;
+  max-width: 480px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #fff;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 15px 45px rgba(20, 15, 40, 0.2);
+  animation: userModalIn 0.25s ease;
+}
+
+@keyframes userModalIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.user-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.user-modal-header h3 {
+  color: #30294a;
+  font-size: 20px;
+  margin: 0;
+}
+
+.user-close-btn {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 8px;
+  background: #f2eff9;
+  color: #655b7d;
+  font-size: 21px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.user-close-btn:hover {
+  background: #e7e0f8;
+  color: #5936c9;
+}
+
+/* Form */
+.user-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-bottom: 17px;
+}
+
+.user-form-group label {
+  color: #48415e;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.user-form-group input,
+.user-form-group select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 12px;
+  border: 1px solid #e1ddeb;
+  border-radius: 8px;
+  background: #fff;
+  color: #30294a;
+  font-size: 14px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.user-form-group input:focus,
+.user-form-group select:focus {
+  border-color: #7654e8;
+  box-shadow: 0 0 0 3px rgba(118, 84, 232, 0.1);
+}
+
+.user-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.user-cancel-btn,
+.user-save-btn {
+  padding: 10px 19px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.user-cancel-btn {
+  background: #fff;
+  color: #655d76;
+  border: 1px solid #ddd8e8;
+}
+
+.user-cancel-btn:hover {
+  background: #f6f4fa;
+}
+
+.user-save-btn {
+  background: linear-gradient(135deg, #7654e8, #5936c9);
+  color: #fff;
+  border: none;
+}
+
+.user-save-btn:hover {
+  box-shadow: 0 4px 12px rgba(103, 69, 210, 0.25);
+  transform: translateY(-1px);
+}
+
+/* Responsive */
+@media (max-width: 650px) {
+  .users-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .users-header h2 {
+    font-size: 21px;
+  }
+
+  .add-user-btn {
+    width: 100%;
+  }
+
+  .role-filter {
+    width: 100%;
+  }
+
+  .user-modal {
+    padding: 20px;
+  }
+
+  .user-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .user-cancel-btn,
+  .user-save-btn {
+    width: 100%;
+  }
+}

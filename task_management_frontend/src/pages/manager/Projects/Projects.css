@@ -1,0 +1,164 @@
+
+.manager-projects {
+    width: 100%;
+}
+
+/* Page Heading */
+.projects-page-heading {
+    margin-bottom: 25px;
+}
+
+.projects-page-heading h2 {
+    font-size: 25px;
+    color: #302d50;
+    margin-bottom: 6px;
+    font-weight: 700;
+}
+
+.projects-page-heading p {
+    color: #88889a;
+    font-size: 13px;
+}
+
+/* Project Count */
+.projects-count {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #f0edff;
+    color: #6251bd;
+    padding: 11px 16px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.projects-count svg {
+    width: 19px;
+    height: 19px;
+    flex-shrink: 0;
+}
+
+/* Search */
+.projects-toolbar {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.projects-search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 350px;
+    max-width: 100%;
+    background: #fff;
+    border: 1px solid #e9e7ef;
+    border-radius: 9px;
+    padding: 0 14px;
+    color: #88869a;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.projects-search:focus-within {
+    border-color: #7663e5;
+    box-shadow: 0 0 0 3px rgba(118, 99, 229, 0.10);
+}
+
+.projects-search svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
+.projects-search input {
+    width: 100%;
+    padding: 12px 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #333;
+    font-size: 13px;
+}
+
+.projects-search input::placeholder {
+    color: #aaa8b8;
+}
+
+/* Project Status */
+.project-status {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.project-status.in_progress {
+    background: #e8f1ff;
+    color: #3478d4;
+}
+
+.project-status.completed {
+    background: #e6f7ed;
+    color: #26965a;
+}
+
+.project-status.planned {
+    background: #fff4df;
+    color: #c18a27;
+}
+
+.project-status.on_hold {
+    background: #fff0e8;
+    color: #d47a36;
+}
+
+.project-status.cancelled {
+    background: #ffe9e9;
+    color: #d34b4b;
+}
+
+/* Error State */
+.projects-error {
+    color: #d64545;
+    background: #fff5f5;
+    border: 1px solid #f8dada;
+    border-radius: 10px;
+}
+
+/* Empty State */
+.projects-empty {
+    text-align: center;
+    padding: 35px !important;
+    color: #9997a8 !important;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .projects-page-heading {
+        align-items: flex-start;
+        gap: 15px;
+        flex-direction: column;
+    }
+
+    .projects-toolbar {
+        width: 100%;
+    }
+
+    .projects-search {
+        width: 100%;
+    }
+
+    .projects-count {
+        padding: 9px 13px;
+    }
+}
+
+@media (max-width: 400px) {
+    .projects-count {
+        font-size: 12px;
+    }
+}

@@ -1,0 +1,297 @@
+
+/* MANAGER HOME */
+
+.manager-home {
+  width: 100%;
+  color: #272641;
+  animation: managerFadeIn 0.35s ease;
+}
+
+/* PAGE ANIMATION */
+
+@keyframes managerFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* STATISTICS GRID */
+
+.manager-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.manager-stat-card {
+  position: relative;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #eeedf5;
+  border-radius: 15px;
+  padding: 23px 21px;
+  box-shadow: 0 4px 15px rgba(43, 35, 95, 0.045);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.manager-stat-card::after {
+  content: "";
+  position: absolute;
+  width: 75px;
+  height: 75px;
+  right: -30px;
+  top: -30px;
+  border-radius: 50%;
+  background: rgba(105, 85, 215, 0.035);
+  pointer-events: none;
+}
+
+.manager-stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(43, 35, 95, 0.09);
+}
+
+/* STATISTICS TOP */
+
+.manager-stat-top {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 22px;
+}
+
+/* STATISTICS ICONS */
+
+.manager-stat-icon {
+  width: 53px;
+  height: 53px;
+  min-width: 53px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.manager-stat-icon svg {
+  width: 23px;
+  height: 23px;
+  flex-shrink: 0;
+}
+
+.manager-stat-icon.blue {
+  background: #e8f2ff;
+  color: #3985d8;
+}
+
+.manager-stat-icon.purple {
+  background: #efebff;
+  color: #6955d7;
+}
+
+.manager-stat-icon.orange {
+  background: #fff1e2;
+  color: #e79535;
+}
+
+.manager-stat-icon.green {
+  background: #e7f8ee;
+  color: #35a66b;
+}
+
+/* STATISTICS LABEL */
+
+.manager-stat-label {
+  color: #858399;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+/* STATISTICS VALUE */
+
+.manager-stat-card h2 {
+  margin: 0 0 9px;
+  color: #302d50;
+  font-size: 27px;
+  font-weight: 750;
+  letter-spacing: -0.5px;
+}
+
+.manager-stat-card p {
+  margin: 0;
+  color: #9997a8;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* TEAM OVERVIEW */
+
+.manager-home-section {
+  background: #ffffff;
+  border: 1px solid #eeedf5;
+  border-radius: 15px;
+  padding: 24px;
+  box-shadow: 0 4px 15px rgba(43, 35, 95, 0.045);
+  transition: box-shadow 0.2s ease;
+}
+
+.manager-home-section:hover {
+  box-shadow: 0 7px 22px rgba(43, 35, 95, 0.07);
+}
+
+/* SECTION HEADING */
+
+.manager-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 19px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #f0eff5;
+}
+
+.manager-section-heading h3 {
+  margin: 0;
+  color: #302d50;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.manager-section-heading span {
+  padding: 7px 12px;
+  color: #6955d7;
+  background: #f0edff;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+/* SECTION DESCRIPTION */
+
+.manager-home-section p {
+  color: #9997a8;
+  font-size: 13px;
+  margin: 0;
+  line-height: 1.7;
+}
+
+/* ERROR MESSAGE */
+
+.manager-dashboard-error {
+  padding: 14px 17px;
+  margin-bottom: 22px;
+  background: #fff1f1;
+  color: #c94450;
+  border: 1px solid #ffd9dc;
+  border-left: 4px solid #df5965;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+  .manager-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
+
+/* SMALL TABLET */
+
+@media (max-width: 750px) {
+  .manager-home-section {
+    padding: 20px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 520px) {
+  .manager-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 19px;
+  }
+
+  .manager-stat-card {
+    padding: 15px 12px;
+  }
+
+  .manager-stat-top {
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  .manager-stat-icon {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    border-radius: 11px;
+  }
+
+  .manager-stat-icon svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .manager-stat-label {
+    font-size: 11px;
+  }
+
+  .manager-stat-card h2 {
+    font-size: 22px;
+  }
+
+  .manager-stat-card p {
+    font-size: 11px;
+  }
+
+  .manager-home-section {
+    padding: 17px;
+  }
+
+  .manager-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+  }
+}
+
+/* VERY SMALL MOBILE */
+
+@media (max-width: 360px) {
+  .manager-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .manager-stat-card {
+    padding: 16px;
+  }
+
+  .manager-stat-top {
+    margin-bottom: 14px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .manager-home,
+  .manager-stat-card {
+    animation: none;
+    transition: none;
+  }
+}

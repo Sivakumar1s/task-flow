@@ -1,0 +1,129 @@
+
+.manager-employees {
+    width: 100%;
+}
+
+/* Page Heading */
+.employees-page-heading {
+    margin-bottom: 25px;
+}
+
+.employees-page-heading h2 {
+    font-size: 25px;
+    color: #302d50;
+    margin-bottom: 6px;
+    font-weight: 700;
+}
+
+.employees-page-heading p {
+    color: #88889a;
+    font-size: 13px;
+}
+
+/* Employee Count */
+.employees-count {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #f0edff;
+    color: #6251bd;
+    padding: 11px 16px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.employees-count svg {
+    width: 19px;
+    height: 19px;
+    flex-shrink: 0;
+}
+
+/* Toolbar */
+.employees-toolbar {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.employees-search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 350px;
+    max-width: 100%;
+    background: #ffffff;
+    border: 1px solid #e9e7ef;
+    border-radius: 9px;
+    padding: 0 14px;
+    color: #88869a;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.employees-search:focus-within {
+    border-color: #7663e5;
+    box-shadow: 0 0 0 3px rgba(118, 99, 229, 0.10);
+}
+
+.employees-search svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
+.employees-search input {
+    width: 100%;
+    padding: 12px 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #333;
+    font-size: 13px;
+}
+
+.employees-search input::placeholder {
+    color: #aaa8b8;
+}
+
+/* Error Message */
+.employees-error {
+    color: #d64545;
+    background: #fff5f5;
+    border: 1px solid #f8dada;
+    border-radius: 10px;
+}
+
+/* Empty Message */
+.employees-empty {
+    text-align: center;
+    padding: 35px !important;
+    color: #9997a8 !important;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .employees-page-heading {
+        align-items: flex-start;
+        gap: 15px;
+        flex-direction: column;
+    }
+
+    .employees-count {
+        padding: 9px 13px;
+    }
+
+    .employees-toolbar {
+        width: 100%;
+    }
+
+    .employees-search {
+        width: 100%;
+    }
+}
+
+@media (max-width: 400px) {
+    .employees-count {
+        font-size: 12px;
+    }
+}

@@ -1,0 +1,570 @@
+
+/* ================= MAIN DASHBOARD ================= */
+
+.employee-dashboard {
+  display: flex;
+  min-height: 100vh;
+  background: #f6f7fb;
+  color: #25243a;
+}
+
+/* ================= SIDEBAR ================= */
+
+.employee-sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1200;
+
+  width: 255px;
+  min-width: 255px;
+  height: 100vh;
+  height: 100dvh;
+
+  background: linear-gradient(180deg, #5141a8, #342875);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 25px 16px;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+/* ================= LOGO ================= */
+
+.employee-logo {
+  padding: 5px 12px 35px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.employee-logo-content {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.employee-logo-icon {
+  width: 64px;
+  height: 64px;
+  min-width: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  color: #5141a8;
+  border-radius: 18px;
+  font-size: 48px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.employee-logo-text h2 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.employee-logo-text span {
+  display: block;
+  margin-top: 6px;
+  color: #d3cdf5;
+  font-size: 16px;
+}
+
+/* ================= NAVIGATION ================= */
+
+.employee-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.employee-nav a {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 13px 14px;
+  border-radius: 9px;
+  color: #e3defa;
+  text-decoration: none;
+  font-size: 14px;
+  transition: all 0.25s ease;
+}
+
+.employee-nav a span {
+  font-size: 18px;
+}
+
+.employee-nav a:hover,
+.employee-nav a.active {
+  background: rgba(255, 255, 255, 0.17);
+  color: white;
+}
+
+/* ================= LOGOUT ================= */
+
+.employee-sidebar-bottom {
+  margin-top: auto;
+  padding: 15px 5px 0;
+}
+
+.employee-sidebar-bottom button {
+  width: 100%;
+  border: none;
+  border-radius: 9px;
+  padding: 13px;
+  background: rgba(255, 255, 255, 0.12);
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.employee-sidebar-bottom button:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+/* ================= MAIN CONTENT ================= */
+
+.employee-main {
+  flex: 1;
+  min-width: 0;
+  margin-left: 255px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ================= HEADER ================= */
+
+.employee-header {
+  min-height: 105px;
+  padding: 20px 32px;
+  background: #ffffff;
+  border-bottom: 1px solid #e9e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* ================= MOBILE MENU BUTTON ================= */
+
+.employee-mobile-menu-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 9px;
+  background: #5141a8;
+  color: white;
+  font-size: 23px;
+  cursor: pointer;
+  z-index: 1300;
+}
+
+/* ================= HEADER INFO ================= */
+
+.employee-header-info h1 {
+  margin: 0 0 7px;
+  font-size: 25px;
+  font-weight: 700;
+  color: #25243a;
+}
+
+.employee-header-info p {
+  margin: 0;
+  color: #858397;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* ================= PROFILE ================= */
+
+.employee-header-actions {
+  display: flex;
+  align-items: center;
+}
+
+.employee-role-badge {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 8px 14px;
+  background: #f7f5ff;
+  border: 1px solid #ebe7ff;
+  border-radius: 10px;
+}
+
+.employee-avatar {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  background: #5141a8;
+  color: #ffffff;
+  border-radius: 9px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.employee-role-badge strong,
+.employee-role-badge span {
+  display: block;
+}
+
+.employee-role-badge strong {
+  color: #332b65;
+  font-size: 13px;
+}
+
+.employee-role-badge span {
+  margin-top: 3px;
+  color: #89869d;
+  font-size: 11px;
+}
+
+/* ================= PAGE CONTENT ================= */
+
+.employee-content {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  padding: 28px 32px;
+  box-sizing: border-box;
+}
+
+/* ================= MOBILE BACKDROP ================= */
+
+.employee-sidebar-backdrop {
+  display: none;
+}
+
+/* ================= TABLET ================= */
+
+@media (max-width: 1000px) and (min-width: 551px) {
+
+  .employee-sidebar {
+    width: 220px;
+    min-width: 220px;
+    padding: 22px 12px;
+  }
+
+  .employee-main {
+    margin-left: 220px;
+  }
+
+  .employee-logo-content {
+    gap: 12px;
+  }
+
+  .employee-logo-icon {
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+    font-size: 38px;
+  }
+
+  .employee-logo-text h2 {
+    font-size: 21px;
+  }
+
+  .employee-logo-text span {
+    font-size: 13px;
+  }
+
+  .employee-header {
+    padding: 20px;
+  }
+
+  .employee-header-info h1 {
+    font-size: 22px;
+  }
+
+  .employee-content {
+    padding: 20px;
+  }
+}
+
+/* ================= SMALL TABLET ================= */
+
+@media (max-width: 768px) and (min-width: 551px) {
+
+  .employee-sidebar {
+    width: 195px;
+    min-width: 195px;
+    padding: 20px 10px;
+  }
+
+  .employee-main {
+    margin-left: 195px;
+  }
+
+  .employee-nav a {
+    padding: 12px 10px;
+    font-size: 13px;
+  }
+
+  .employee-logo-icon {
+    width: 43px;
+    height: 43px;
+    min-width: 43px;
+    font-size: 30px;
+  }
+
+  .employee-logo-text h2 {
+    font-size: 19px;
+  }
+
+  .employee-logo-text span {
+    font-size: 11px;
+  }
+}
+
+/* ================= MOBILE DASHBOARD ================= */
+
+@media (max-width: 550px) {
+
+  .employee-dashboard {
+    display: block;
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+    overflow-x: hidden;
+  }
+
+  /* HAMBURGER BUTTON */
+
+  .employee-mobile-menu-btn {
+    display: flex;
+    position: fixed;
+    top: 19px;
+    left: 15px;
+    z-index: 1300;
+  }
+
+  /* MOBILE SIDEBAR */
+
+  .employee-sidebar {
+    position: fixed;
+    top: 0;
+    left: -280px;
+
+    width: 260px;
+    min-width: 260px;
+    height: 100vh;
+    height: 100dvh;
+
+    padding: 22px 15px;
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    display: flex;
+    flex-direction: column;
+
+    z-index: 1200;
+    transition: left 0.3s ease;
+    box-shadow: 5px 0 20px rgba(0, 0, 0, 0.15);
+  }
+
+  .employee-sidebar.mobile-open {
+    left: 0;
+  }
+
+  /* LOGO */
+
+  .employee-logo {
+    padding: 5px 5px 20px;
+    margin-bottom: 20px;
+  }
+
+  .employee-logo-content {
+    gap: 12px;
+  }
+
+  .employee-logo-icon {
+    width: 43px;
+    height: 43px;
+    min-width: 43px;
+    font-size: 30px;
+  }
+
+  .employee-logo-text h2 {
+    font-size: 21px;
+  }
+
+  .employee-logo-text span {
+    font-size: 12px;
+  }
+
+  /* NAVIGATION */
+
+  .employee-nav {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 9px;
+    overflow: visible;
+  }
+
+  .employee-nav a {
+    width: 100%;
+    flex: none;
+    padding: 13px 15px;
+    font-size: 14px;
+    gap: 13px;
+  }
+
+  .employee-nav a span {
+    font-size: 18px;
+  }
+
+  .employee-nav a:hover {
+    transform: none;
+  }
+
+  /* LOGOUT */
+
+  .employee-sidebar-bottom {
+    margin-top: auto;
+    padding: 20px 5px 5px;
+  }
+
+  /* BACKDROP */
+
+  .employee-sidebar-backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(20, 15, 45, 0.5);
+    z-index: 1150;
+  }
+
+  /* MAIN */
+
+  .employee-main {
+    display: flex;
+    width: 100%;
+    min-width: 0;
+    min-height: 100vh;
+    min-height: 100dvh;
+    margin: 0;
+  }
+
+  /* HEADER */
+
+  .employee-header {
+    position: relative;
+    min-height: 85px;
+    padding: 15px 14px 15px 65px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .employee-header-info {
+    min-width: 0;
+    flex: 1;
+  }
+
+  .employee-header-info h1 {
+    font-size: 18px;
+    margin-bottom: 5px;
+  }
+
+  .employee-header-info p {
+    font-size: 11px;
+  }
+
+  .employee-header-actions {
+    flex-shrink: 0;
+  }
+
+  .employee-role-badge {
+    padding: 5px 8px;
+    gap: 7px;
+  }
+
+  .employee-avatar {
+    width: 32px;
+    height: 32px;
+    font-size: 13px;
+  }
+
+  .employee-role-badge strong {
+    font-size: 11px;
+  }
+
+  .employee-role-badge span {
+    font-size: 10px;
+  }
+
+  /* CONTENT */
+
+  .employee-content {
+    display: block;
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    padding: 20px 14px 30px;
+    overflow: visible;
+  }
+}
+
+/* ================= HIDE SCROLLBARS ================= */
+
+.employee-dashboard,
+.employee-dashboard * {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.employee-dashboard::-webkit-scrollbar,
+.employee-dashboard *::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+/* Lucide Navigation Icons */
+
+.employee-nav-icon {
+    width: 19px;
+    height: 19px;
+    min-width: 19px;
+    flex-shrink: 0;
+    display: block;
+    color: inherit;
+}
+
+/* Navigation alignment */
+
+.employee-nav a {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+/* Logout icon alignment */
+
+.employee-sidebar-bottom button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.employee-sidebar-bottom button svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}

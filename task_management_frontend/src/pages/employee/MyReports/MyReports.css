@@ -1,0 +1,186 @@
+
+/* ================= EMPLOYEE MY REPORTS ================= */
+
+.my-reports-page {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+}
+
+/* ================= PAGE HEADING ================= */
+
+.my-reports-heading {
+    margin-bottom: 25px;
+}
+
+/* ================= REPORT FORM CARD ================= */
+
+.report-form-card {
+    width: 100%;
+    max-width: 750px;
+    padding: 25px;
+}
+
+/* ================= FORM GROUPS ================= */
+
+.report-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.report-form-group label {
+    color: #403d5b;
+    font-size: 13px;
+    font-weight: 650;
+}
+
+.report-form-group select,
+.report-form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #e8e6f0;
+    border-radius: 9px;
+    outline: none;
+    background: #ffffff;
+    color: #514e68;
+    font-size: 13px;
+    font-family: inherit;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.report-form-group select {
+    min-height: 44px;
+    cursor: pointer;
+}
+
+.report-form-group select:focus,
+.report-form-group textarea:focus {
+    border-color: #a99bed;
+    box-shadow: 0 0 0 3px rgba(105, 86, 216, 0.08);
+}
+
+.report-form-group select:disabled,
+.report-form-group textarea:disabled {
+    background: #f7f6fa;
+    color: #9997a8;
+    cursor: not-allowed;
+}
+
+.report-form-group textarea {
+    resize: vertical;
+    min-height: 135px;
+    line-height: 1.7;
+}
+
+.report-form-group textarea::placeholder {
+    color: #aaa8b7;
+}
+
+.report-form-group small {
+    color: #9290a2;
+    font-size: 11px;
+    text-align: right;
+}
+
+/* ================= PROGRESS RANGE ================= */
+
+.report-form-group input[type="range"] {
+    width: 100%;
+    height: 7px;
+    margin: 8px 0;
+    accent-color: #6956d8;
+    cursor: pointer;
+}
+
+.report-form-group input[type="range"]:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.progress-range-labels {
+    display: flex;
+    justify-content: space-between;
+    color: #9290a2;
+    font-size: 11px;
+}
+
+/* ================= SUBMIT BUTTON ================= */
+
+.report-submit-btn {
+    min-width: 165px;
+    margin-top: 2px;
+}
+
+.report-submit-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* ================= TABLET ================= */
+
+@media (max-width: 900px) {
+    .report-form-card {
+        max-width: 100%;
+    }
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 650px) {
+    .my-reports-heading {
+        margin-bottom: 20px;
+    }
+
+    .report-form-card {
+        padding: 18px;
+        border-radius: 12px;
+    }
+
+    .report-form-group {
+        gap: 9px;
+        margin-bottom: 21px;
+    }
+
+    .report-form-group label {
+        font-size: 12px;
+    }
+
+    .report-form-group select,
+    .report-form-group textarea {
+        padding: 11px 12px;
+        font-size: 13px;
+    }
+
+    .report-form-group textarea {
+        min-height: 120px;
+    }
+
+    .report-submit-btn {
+        width: 100%;
+        min-height: 44px;
+    }
+}
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 380px) {
+    .report-form-card {
+        padding: 15px;
+    }
+
+    .report-form-group {
+        margin-bottom: 19px;
+    }
+}
+
+/* ================= ACCESSIBILITY ================= */
+
+@media (prefers-reduced-motion: reduce) {
+    .report-form-group select,
+    .report-form-group textarea {
+        transition: none;
+    }
+}
